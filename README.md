@@ -5,7 +5,7 @@
 ![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/YuriSizuku/OnscripterYuri/build_linux.yml?label=linux(x86|x64|arm|arm64)&logo=linux&style=flat-square)![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/YuriSizuku/OnscripterYuri/build_darwin.yml?label=mac(x64|arm64)&logo=apple&style=flat-square)
 
 ☘️ An enhancement ONScripter project porting to many platforms, especially **web** ！
-We also support for `windows`, `linux`, `mac`, `android`, `retroarch` and `psv`. This project is base on [ONScripter-Jh](https://github.com/jh10001/ONScripter-Jh) by `SDL2`.
+We also support for `windows`, `linux`, `mac`, `android` and `psv`. This project is base on [ONScripter-Jh](https://github.com/jh10001/ONScripter-Jh) by `SDL2`.
 
 Online Demo: [lifegame](https://onsgame.netlify.app/lifegame/), [luasnow](https://onsgame.netlify.app/luasnow/), [noesis1 (lazyload)](https://onsgame.netlify.app/noesis1/)
 PSV: [psv-OnscripterJH](https://github.com/YuriSizuku/psv-OnscripterJH/releases)
@@ -40,7 +40,6 @@ New features :
   - [x] linux
     - [x] x86, x64 (local compile, static or dynamic link)
     - [x] arm, aarch64 (cross compile, SDL2 build from raspberrypi, static link)
-    - [x] retroarch (contributed by [iyzsong](https://github.com/iyzsong))
   - [x] mac
     - [x] x64, arm64 (local compile, contributed by [yujincheng08](https://github.com/yujincheng08))
   - [x] web (by emscripten)
